@@ -1,0 +1,14 @@
+{
+  "name": "billow-finance",
+  "version": "1.2.0",
+  "description": "Review pending approvals and questions, inspect saved playbooks and check run status in Billow. This connection is read-only.",
+  "author": {
+    "name": "Billow Labs Inc",
+    "url": "https://thebillow.ai"
+  },
+  "displayName": "Billow for Finance",
+  "icon": "./assets/billow.png",
+  "supportUrl": "https://thebillow.ai/support",
+  "privacyPolicyUrl": "https://thebillow.ai/privacy-policy",
+  "termsOfServiceUrl": "https://thebillow.ai/terms"
+}

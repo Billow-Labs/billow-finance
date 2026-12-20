@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "billow": {
+      "type": "http",
+      "url": "https://backend.thebillow.ai/mcp/playbooks/"
+    }
+  }
+}
