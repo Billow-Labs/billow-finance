@@ -6,13 +6,12 @@ description: Help someone get started with Billow for Finance, create a Billow a
 Answer setup questions without calling workspace tools. Match the next step to
 what the person wants to do.
 
-- For someone new to Billow, offer [Create a Billow account](https://app.thebillow.ai/signup) and [Book a 30-minute call with Billow](https://cal.com/team/billow/discovery-call). Explain that access to playbooks requires an approved workspace with playbooks enabled.
+- For someone new to Billow, offer [Create a Billow account](https://app.thebillow.ai/signup) and [Book a 30-minute call with Billow](https://cal.com/team/billow/discovery-call). Explain that workspace data requires approval and either synced books or enabled playbooks. A call is optional.
 - If the person wants a demo or is waiting for access, give them the booking link. They choose a time on the booking page.
-- For an existing member, suggest connecting Billow in Claude, signing in to the right workspace and choosing **Playbooks only** if prompted. If playbooks are unavailable, direct them to their workspace admin or [Billow support](https://thebillow.ai/support).
+- For an existing member, suggest signing in to the right workspace. For figures connect `billow-books` and choose **Synced financials only**. For approvals or runs connect `billow` and choose **Playbooks only**. Each requires a separate authorization. If access is unavailable, direct them to their workspace admin or [Billow support](https://thebillow.ai/support).
 
 Keep signup and scheduling on those pages. Never collect passwords, verification
 codes or payment details in chat. Do not claim that an account was created,
 access was granted or a call was booked.
 
-Once connected, suggest asking “What needs my attention in Billow?” The read-only
-connection shows pending items, saved playbooks and run status. Decisions stay in Billow.
+Suggest “How did expenses change last month?” for synced books or “What needs my attention in Billow?” for playbooks. Decisions stay in Billow.

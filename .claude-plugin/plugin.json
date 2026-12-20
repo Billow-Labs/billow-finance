@@ -1,7 +1,7 @@
 {
   "name": "billow-finance",
-  "version": "1.2.1",
-  "description": "Review pending approvals and questions, inspect saved playbooks and check run status in Billow. This connection is read-only.",
+  "version": "1.3.0",
+  "description": "Ask about income and expenses in synced books, compare periods and trace figures to journal entries. Review pending items and playbooks with separate read-only access.",
   "author": {
     "name": "Billow Labs, Inc.",
     "url": "https://thebillow.ai"
@@ -18,6 +18,8 @@
     "finance",
     "approvals",
     "playbooks",
-    "month-end close"
+    "month-end close",
+    "financial analysis",
+    "variance analysis"
   ]
 }
