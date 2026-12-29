@@ -1,7 +1,7 @@
 {
   "name": "billow-finance",
-  "version": "1.3.0",
-  "description": "Ask about income and expenses in synced books, compare periods and trace figures to journal entries. Review pending items and playbooks with separate read-only access.",
+  "version": "1.4.0",
+  "description": "Ask how the month went, why a figure moved, how you are doing against budget and where the close stands. Read-only, from your Billow workspace.",
   "author": {
     "name": "Billow Labs, Inc.",
     "url": "https://thebillow.ai"

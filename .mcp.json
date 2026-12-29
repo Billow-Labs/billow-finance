@@ -2,11 +2,7 @@
   "mcpServers": {
     "billow": {
       "type": "http",
-      "url": "https://backend.thebillow.ai/mcp/playbooks/"
-    },
-    "billow-books": {
-      "type": "http",
-      "url": "https://backend.thebillow.ai/mcp/finance/"
+      "url": "https://backend.thebillow.ai/mcp"
     }
   }
 }
