@@ -1,17 +1,28 @@
 ---
 name: get-started
-description: Help someone get started with Billow for Finance, create a Billow account, book a discovery call, or connect an existing workspace to Claude.
+description: Help someone start with Billow, whether they are new or already have a workspace. Use when someone asks what Billow can do here, how to create an account, sign in, connect a system or book a call, or when no data is connected yet.
 ---
 
-Answer setup questions without calling workspace tools. Match the next step to
-what the person wants to do.
+**Someone without a Billow account:** offer to
+[create an account](https://app.thebillow.ai/signup) or
+[book a 30-minute call](https://cal.com/team/billow/discovery-call). Answer without
+calling workspace tools.
 
-- For someone new to Billow, offer [Create a Billow account](https://app.thebillow.ai/signup) and [Book a 30-minute call with Billow](https://cal.com/team/billow/discovery-call). Explain that workspace data requires approval and either synced books or enabled playbooks. A call is optional.
-- If the person wants a demo or is waiting for access, give them the booking link. They choose a time on the booking page.
-- For an existing member, suggest signing in to the right workspace. For figures connect `billow-books` and choose **Synced financials only**. For approvals or runs connect `billow` and choose **Playbooks only**. Each requires a separate authorization. If access is unavailable, direct them to their workspace admin or [Billow support](https://thebillow.ai/support).
+**A signed-in member:** call `get_onboarding_status` once. Say what is connected, then
+offer up to three questions its `capabilities` allow. The ones about figures and budget also
+need a connected accounting system. Choose from:
 
-Keep signup and scheduling on those pages. Never collect passwords, verification
-codes or payment details in chat. Do not claim that an account was created,
-access was granted or a call was booked.
+- "How did we do last month?"
+- "Why did expenses go up last month?"
+- "Where are we on the close?"
+- "How are we doing against budget?"
+- "What needs my attention?"
 
-Suggest “How did expenses change last month?” for synced books or “What needs my attention in Billow?” for playbooks. Decisions stay in Billow.
+If nothing is connected, skip the questions and pass on `next_action`. Share a link from
+`get_onboarding_link` when `next_action` names a destination, or when they want another
+system and `capabilities.connect` is true. Otherwise their workspace admin has to connect it.
+A connected system may still be syncing, so don't promise an answer.
+
+Say once that this connection only reads: approvals, runs and changes happen in Billow.
+Passwords, codes and payment details belong on Billow's own pages. For access problems,
+point to the workspace admin or [support](https://thebillow.ai/support).
